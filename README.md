@@ -98,4 +98,4 @@ This project is available for educational and portfolio purposes.
 
 ---
 
-Developed by **Siddardha Koduri**
+Developed by **Koduri Bala Swetha Sree**
