@@ -1,32 +1,101 @@
-# React + TypeScript + Vite
+# Aura RAG – Classy PDF Intelligence
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aura RAG is an AI-powered PDF Intelligence platform that allows users to upload PDF documents, ask natural language questions, and receive context-aware answers generated using Retrieval-Augmented Generation (RAG).
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://aura-rag-classy-pdf-intelligence.vercel.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+* 📄 Upload and analyze PDF documents
+* 🤖 AI-powered question answering
+* 🔍 Retrieval-Augmented Generation (RAG)
+* ⚡ Fast document search and retrieval
+* 🧠 NVIDIA AI & Google Gemini support
+* 📧 Email OTP authentication
+* 🎨 Modern responsive UI
+* 🌙 Clean and professional interface
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+---
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## 🛠️ Tech Stack
+
+* React
+* TypeScript
+* Vite
+* PDF.js
+* NVIDIA API
+* Google Gemini API
+* Vercel
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+ ├── components/
+ ├── ChatArea.tsx
+ ├── Sidebar.tsx
+ ├── DocPanel.tsx
+ ├── LoginScreen.tsx
+ ├── ragEngine.ts
+ ├── pdfParser.ts
+ ├── emailService.ts
+ ├── db.ts
+ ├── App.tsx
+ └── main.tsx
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Aura-RAG-Classy-PDF-Intelligence.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file:
+
+```env
+VITE_DEFAULT_PROVIDER=nvidia
+VITE_NVIDIA_API_KEY=YOUR_API_KEY
+VITE_GEMINI_API_KEY=YOUR_API_KEY
+```
+
+Run locally:
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Screenshots
+
+<img width="1914" height="892" alt="Screenshot 2026-06-26 192332" src="https://github.com/user-attachments/assets/4ebb64e2-c914-4b1e-a65c-97d435d47d3b" />
+<img width="1918" height="882" alt="Screenshot 2026-06-26 192600" src="https://github.com/user-attachments/assets/669593ec-9f89-48b4-a156-f62cab2e6278" />
+<img width="1917" height="901" alt="Screenshot 2026-06-26 192729" src="https://github.com/user-attachments/assets/32f3743b-22a9-4666-bb64-dc79bc4c6ed6" />
+<img width="1916" height="899" alt="Screenshot 2026-06-26 192742" src="https://github.com/user-attachments/assets/9b84ef7b-77d7-4c3e-869f-19e4fa2109db" />
+
+
+---
+
+## 📜 License
+
+This project is available for educational and portfolio purposes.
+
+---
+
+Developed by **Siddardha Koduri**
